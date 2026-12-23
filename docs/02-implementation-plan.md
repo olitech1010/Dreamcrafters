@@ -6,7 +6,7 @@ Built one step at a time. Each step ends with a review; the next starts only aft
 - **Stack:** Next.js (TypeScript). Database, accounts and file storage (proposed: Supabase) and Paystack are added when the store needs them.
 - **Theme:** orange `#F26B1D` and black `#1A1A1D` (soft charcoal) on white. Replaces the brief's navy and champagne gold, at the client's request.
 - **Type:** Archivo (headings), Inter (body), self-hosted.
-- **Logo:** new "DC building" monogram in `public/brand/`.
+- **Logo:** construction icon (tower crane and building) with the company name in `public/brand/`.
 - **Imagery:** free stock photos and video, plus a few generated images for people scenes, with no faces shown. See `public/CREDITS.md`. All to be replaced with the company's own work.
 
 ## Sitemap
