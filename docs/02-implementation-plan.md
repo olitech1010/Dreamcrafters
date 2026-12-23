@@ -17,9 +17,9 @@ Home · About · Services · Drawing Store (category, product, cart, checkout) �
 | # | Step | Contents | Status |
 |---|---|---|---|
 | 1 | Foundation and home | Brand, design tokens, header, footer, home page with 3-slide hero and scroll animation | Approved |
-| 2 | Company pages | About, Services, Contact, lighter phone hero | **Built, awaiting review** |
-| 3 | Construction and portfolio | Construction, Projects, project detail (Phase 1 complete) | Next |
-| 4 | Store design | Store, categories, filters, product, cart (no payments) | |
+| 2 | Company pages | About, Services, Contact, lighter phone hero | Approved |
+| 3 | Construction and portfolio | Construction, Projects, project detail (Phase 1 complete) | **Built, awaiting review** |
+| 4 | Store design | Store, categories, filters, product, cart (no payments) | Next |
 | 5 | Store backend | Database, accounts, checkout, Paystack with server-side verification, protected downloads, email | |
 | 6 | Requests and dashboards | Custom design and construction forms with uploads, customer and admin dashboards | |
 | 7 | Blog, legal, launch | Blog, policies, SEO, analytics, backups, deployment, admin training | |
