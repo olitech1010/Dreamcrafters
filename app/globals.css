@@ -236,3 +236,4 @@ html{scroll-padding-top:90px}
 .total{display:flex;justify-content:space-between;gap:1rem;font:800 1.15rem var(--head);padding:1.2rem 0}
 @media(max-width:1000px){.product .detail{grid-template-columns:1fr}}
 @media(max-width:600px){.filters label{flex-basis:calc(50% - .4rem)}.filters .search{flex-basis:100%}.lines li{grid-template-columns:72px 1fr}.lines b{grid-column:2;text-align:left}}
+body:has(.lines) .wa{display:none}
