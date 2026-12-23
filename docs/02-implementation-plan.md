@@ -4,6 +4,7 @@ Built one step at a time. Each step ends with a review; the next starts only aft
 
 ## Decisions
 - **Stack:** Next.js (TypeScript). Database, accounts and file storage (proposed: Supabase) and Paystack are added when the store needs them.
+- **Motion:** Embla (hero carousel) and Motion (entrance and scroll animation). Reduced-motion settings are respected.
 - **Theme:** orange `#F26B1D` and black `#1A1A1D` (soft charcoal) on white. Replaces the brief's navy and champagne gold, at the client's request.
 - **Type:** Archivo (headings), Inter (body), self-hosted.
 - **Logo:** construction icon (tower crane and building) with the company name in `public/brand/`.
@@ -15,7 +16,7 @@ Home · About · Services · Drawing Store (category, product, cart, checkout) �
 ## Steps
 | # | Step | Contents | Status |
 |---|---|---|---|
-| 1 | Foundation and home | Brand, design tokens, header, footer, home page | **Built, awaiting review** |
+| 1 | Foundation and home | Brand, design tokens, header, footer, home page with 3-slide hero and scroll animation | **Built, awaiting review** |
 | 2 | Company pages | About, Services, Contact | Next |
 | 3 | Construction and portfolio | Construction, Projects, project detail (Phase 1 complete) | |
 | 4 | Store design | Store, categories, filters, product, cart (no payments) | |

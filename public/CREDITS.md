@@ -25,3 +25,5 @@ Unsplash, Pexels and Coverr licences allow free commercial use.
 | images/work-structural.webp | Unsplash | https://images.unsplash.com/photo-1541888946425-d81bb19240f5 |
 | images/cta.webp | Unsplash | https://images.unsplash.com/photo-1565008447742-97f6f38c985c |
 | video/site.mp4 | Coverr | https://cdn.coverr.co/videos/coverr-bulldozer-on-the-construction-site-2286/720p.mp4 |
+| images/hero-build.webp | AI generated (Figma, Gemini image model) | no identifiable people |
+| images/hero-store.webp | Unsplash | https://images.unsplash.com/photo-1600585154340-be6161a56a0c |
