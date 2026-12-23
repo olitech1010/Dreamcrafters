@@ -50,3 +50,14 @@ export const showcase = [
 
 // Add only genuine reviews, with the client's permission. Hidden while empty.
 export const testimonials: { name: string; project: string; quote: string }[] = [];
+
+export const serviceItems: Record<string, string[]> = {
+  "svc-architecture": ["Residential building design", "Commercial building design", "Office building design", "Industrial building design", "Floor plans and space planning", "Elevations and sections", "Building extensions", "Renovation and remodelling"],
+  "svc-structural": ["Structural analysis and design", "Foundation and footing design", "Reinforced concrete design", "Beam and column design", "Slab design", "Steel structural design", "Structural detailing", "Reinforcement schedules"],
+  "svc-drawings": ["Architectural working drawings", "Structural working drawings", "Construction details", "Technical documentation", "Building permit drawing packages"],
+  "svc-roofing": ["Timber roof truss design", "Steel roof truss design", "Roof framing and detailing", "Long-span roofing systems", "Roofing material recommendations"],
+  "svc-3d": ["3D architectural modelling", "Exterior rendering", "Interior rendering", "Realistic architectural visualization", "Walkthrough presentations"],
+  "svc-boq": ["Building material estimates", "Concrete quantity calculations", "Reinforcement quantity schedules", "Roofing material estimates", "Project cost estimates"],
+  "svc-construction": ["Residential, commercial and industrial construction", "Foundation works", "Structural works", "Roofing installation", "Building finishing", "Renovation and remodelling"],
+  "svc-management": ["Construction supervision", "Project coordination", "Quality control", "Progress monitoring", "Material and workmanship checks"],
+};

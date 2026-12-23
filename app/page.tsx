@@ -59,7 +59,7 @@ export default function Home() {
                 <img src={img(image)} alt="" loading="lazy" />
                 <div>
                   <h3>{name}</h3><p>{text}</p>
-                  <Link className="more" href="/services">Learn more<span className="sr-only"> about {name}</span> →</Link>
+                  <Link className="more" href={`/services#${image}`}>Learn more<span className="sr-only"> about {name}</span> →</Link>
                 </div>
               </article>
               </Reveal>
