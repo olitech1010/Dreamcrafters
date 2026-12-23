@@ -32,14 +32,6 @@ export const services = [
   ["Project Management & Supervision", "svc-management", "Coordination, quality control and progress monitoring on site."],
 ] as const;
 
-// Sample listings to show the layout. Replace with real packages and prices.
-export const plans = [
-  { name: "Courtyard Family Home", type: "Residential", beds: 4, floors: 2, pack: "Architectural + Structural", image: "plan-1" },
-  { name: "Brick Accent Townhouse", type: "Residential", beds: 3, floors: 2, pack: "Architectural", image: "plan-2" },
-  { name: "Curved Corner Apartments", type: "Apartment", beds: 2, floors: 3, pack: "Complete Documentation", image: "plan-3" },
-  { name: "Poolside Bungalow", type: "Bungalow", beds: 3, floors: 1, pack: "Architectural", image: "plan-4" },
-];
-
 // Illustrative categories until the company's own project photos are supplied.
 export const showcase = [
   ["Residential", "work-residential"],

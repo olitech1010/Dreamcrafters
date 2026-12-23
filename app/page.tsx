@@ -1,7 +1,9 @@
 import Link from "next/link";
 import HeroSlider from "./components/HeroSlider";
 import { Reveal } from "./components/Motion";
-import { plans, services, showcase, testimonials, whatsappLink } from "@/lib/site";
+import { services, showcase, testimonials, whatsappLink } from "@/lib/site";
+import { plans } from "@/lib/plans";
+import PlanCard from "./components/PlanCard";
 
 const trust = [
   ["Design to delivery", "One team for drawings, engineering and building"],
@@ -73,18 +75,9 @@ export default function Home() {
           <Head kicker="Drawing store" title="Explore our drawing collection" href="/drawing-store" link="View all drawings" />
           <p className="note">Sample listings that show the layout. Real designs and GH₵ prices will replace them.</p>
           <div className="grid four">
-            {plans.map((p, i) => (
-              <Reveal key={p.name} delay={i * 0.1}>
-              <article className="card">
-                <img src={img(p.image)} alt={`${p.name} preview`} loading="lazy" />
-                <div>
-                  <p className="tag">{p.type}</p><h3>{p.name}</h3>
-                  <ul className="specs"><li><b>{p.beds}</b> Beds</li><li><b>{p.floors}</b> {p.floors > 1 ? "Floors" : "Floor"}</li></ul>
-                  <p>{p.pack}</p>
-                  <p className="price">Price coming soon</p>
-                  <a className="btn btn-dark" href={whatsappLink(`Hello, I would like details on the "${p.name}" drawing package.`)}>View Details</a>
-                </div>
-              </article>
+            {plans.slice(0, 4).map((p, i) => (
+              <Reveal key={p.slug} delay={i * 0.1}>
+              <PlanCard plan={p} />
               </Reveal>
             ))}
           </div>
