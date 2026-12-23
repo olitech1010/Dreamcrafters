@@ -1,0 +1,37 @@
+/* Needs :root { --black; --orange (accent); --head (heading font) } plus .wrap, .btn, .btn-ghost, .buttons, .kicker */
+.slider{position:relative;background:var(--black);color:#fff}
+.slider-view{overflow:hidden}
+.slider-track{display:flex;touch-action:pan-y pinch-zoom}
+.slide{flex:0 0 100%;min-width:0;position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;min-height:clamp(600px,calc(100svh - 76px),820px);padding:4rem 0 8rem}
+.slide>img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;transform:scale(1.001);transition:transform 1.2s ease}
+.slide.active>img{transform:scale(1.12);transition:transform 9s cubic-bezier(.2,.5,.4,1)}
+.slide::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(20,20,23,.93) 0%,rgba(20,20,23,.68) 45%,rgba(20,20,23,.15) 100%),linear-gradient(transparent 60%,rgba(20,20,23,.8))}
+.slide-copy{margin-inline:auto}
+.slide .kicker{color:var(--orange);display:flex;align-items:center;gap:.8rem}
+.slide .kicker::before{content:"";width:2.5rem;height:2px;background:var(--orange);flex:none}
+.slide-title{font:850 clamp(2.3rem,6.2vw,5rem)/1.06 var(--head);text-transform:uppercase;letter-spacing:-.02em;margin:0}
+.slide-title span{display:block}
+.slide-title .accent{color:var(--orange)}
+.slide-text{max-width:34rem;font-size:1.1rem;margin-top:1.3rem;color:#e6e4e1}
+.slider-controls{position:absolute;left:0;right:0;bottom:1.6rem;margin-inline:auto;display:flex;align-items:flex-end;gap:1.25rem}
+.dot{flex:1;max-width:220px;background:none;border:0;color:#fff;text-align:left;cursor:pointer;opacity:.55;padding:.4rem 0;transition:opacity .3s}
+.dot:hover,.dot[aria-current="true"]{opacity:1}
+.dot-label{display:flex;gap:.6rem;font:700 .8rem var(--head);letter-spacing:.1em;text-transform:uppercase;margin-bottom:.6rem}
+.dot-label em{font-style:normal}
+.bar{display:block;height:3px;background:rgba(255,255,255,.3);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--orange);transform-origin:left;animation:fill linear forwards}
+.paused .bar i{animation:none!important}
+@keyframes fill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.pause{flex:none;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.4);color:#fff;cursor:pointer;backdrop-filter:blur(8px);font-size:.75rem}
+.progress{position:fixed;top:0;left:0;right:0;height:3px;background:var(--orange);transform-origin:left;z-index:40}
+
+@media(max-width:600px){
+ .slide{min-height:max(520px,calc(100svh - 76px - 3rem));padding:2rem 0 6rem;align-items:flex-end}
+ .slide .kicker,.slide-text{display:none}
+ .slide-title{font-size:clamp(1.75rem,8.6vw,2.6rem)}
+ .slide .buttons{margin-top:1.2rem;gap:.6rem;flex-wrap:nowrap}
+ .slide .btn{flex:1;padding:.7rem .5rem;font-size:.82rem}
+ .cta::before,.slide::after{background:rgba(20,20,23,.7)}
+ .dot-label em{display:none}
+ .slider-controls{gap:.6rem;padding-right:8.5rem}
+}

@@ -9,7 +9,7 @@ import { company, whatsappLink } from "@/lib/site";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.dreamcraftersdesigns.com"),
-  title: { default: "Dream Crafters Designs | Architecture, Engineering & Construction in Ghana", template: "%s | Dream Crafters Designs" },
+  title: { default: "Architects & Builders in Tema, Ghana | Dream Crafters", template: "%s | Dream Crafters Designs" },
   description: "Architectural design, structural engineering, construction drawings and building construction in Tema, Greater Accra, Ghana.",
 };
 
